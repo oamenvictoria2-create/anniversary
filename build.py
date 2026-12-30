@@ -283,7 +283,7 @@ html_content = f"""<!DOCTYPE html>
 <body>
   <div class="card">
     <div class="badge">Since {START_DATE}</div>
-    <h1>Happy 4 Months, {PARTNER_NAME} ❤️</h1>
+    <h1>Happy 4 Month Anniversary, {PARTNER_NAME} ❤️</h1>
     <p class="subtitle">4 months, countless memories, still my favorite person.</p>
     <p class="message">{MESSAGE}</p>
 
