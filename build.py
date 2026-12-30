@@ -112,10 +112,8 @@ REASONS = [
     "The memories we haven't even made yet.",
     "How you make 'us' feel natural.",
     "Every single day you choose to stay.",
-    "Simply because it's you.",
-],
+    "Simply because it's you.",]
     # Keep adding lines here until you hit 100!
-]
 
 # --- HTML GENERATOR ---
 reasons_html = "\n".join(
