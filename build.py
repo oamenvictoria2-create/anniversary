@@ -13,7 +13,6 @@ MESSAGE = (
 
 # Add up to 100 reasons here! Each one in quotes with a comma at the end.
 REASONS = [
-    REASONS = [
     "The way you always know how to make me laugh when I'm stressed.",
     "How effortless everything feels when we're just hanging out.",
     "Your terrible jokes that I secretly love anyway.",
