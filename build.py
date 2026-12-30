@@ -127,7 +127,7 @@ html_content = f"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy 4 Months, {PARTNER_NAME}</title>
+  <title>Happy 4 Months Anniversary, {PARTNER_NAME}</title>
   <style>
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{
